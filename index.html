@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hip-Hop Event Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--Bg Vid-->
+<video autoplay loop id="bgVideo" muted>
+  <source src="eventbgvid.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
+
+<!--Speaker Btn-->
+<button id="speakerBtn">🔇</button>
+
+<div class="wrapper">
+  <!--Regis-->
+  <div class="container">
+    <h2>FlowFest 2025</h2>
+    <form id="registrationForm">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required pattern="[0-9]{10}">
+      <button type="submit">Claim Your Spot</button>
+      <p id="msg"></p>
+    </form>
+    <button id="downloadBtn">Download Registrations (Organizer Only)</button>
+  </div>
+
+  <!--Event Rule-->
+  <div class="rules">
+    <h3>Event Rules & Regulations</h3>
+    <ul>
+      <li>Participants must arrive 30 minutes before the event starts.</li>
+      <li>Dress code: hip-hop streetwear encouraged.</li>
+      <li>No outside food or drinks allowed.</li>
+      <li>Any violent or disruptive behavior will result in immediate removal without refund.</li>
+      <li>Bring a valid ID for registration verification.</li>
+      <li>Website designed by Paksh Sawariya, he accepts compliments and coffee only.</li>
+    </ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
